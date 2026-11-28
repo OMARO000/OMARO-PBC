@@ -35,8 +35,8 @@ def chunks(path, url, page):
             part, text = text[:MAX], text[MAX:]
             out.append({"page": page, "title": f"{page}: {title}" if title != page else page,
                         "url": url + (f"#{anchor}" if anchor else ""), "text": part})
-    for el in main.find_all(["h1", "h2", "h3", "p", "li", "td", "th", "div"], recursive=True):
-        if el.name == "div" and el.find(["p", "li", "h1", "h2", "h3", "div", "td"]):
+    for el in main.find_all(["h1", "h2", "h3", "p", "li", "td", "th", "dt", "dd", "div"], recursive=True):
+        if el.name == "div" and el.find(["p", "li", "h1", "h2", "h3", "div", "td", "dt", "dd"]):
             continue
         t = el.get_text(" ", strip=True)
         if not t:
@@ -55,7 +55,7 @@ def chunks(path, url, page):
                 title = f"{doc}: {t}" if doc else t
             anchor = box.get("id") or anchor
         else:
-            buf.append(t + ("." if el.name in ("h3", "li", "td", "th") and not t.endswith((".", "?", ":", "!")) else ""))
+            buf.append(t + ("." if el.name in ("h3", "li", "td", "th", "dt") and not t.endswith((".", "?", ":", "!")) else ""))
     flush()
     return out
 

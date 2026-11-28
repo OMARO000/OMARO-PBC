@@ -353,7 +353,7 @@ const KB: Chunk[] = [
 "page": "Origins",
 "title": "Origins: The thinking behind the work.",
 "url": "/origins",
-"text": "OMARO began with one question: who holds the authority when a person uses technology? Four papers set out the answer and the standards that follow from it. The name The white papers"
+"text": "OMARO began with one question: who holds the authority when a person uses technology? Four papers set out the answer and the standards that follow from it. The name OMARO /noun/. From Omar, also written Umar (Arabic \u0639\u0645\u0631 ): flourishing, long-lived, from the root \u02bf-m-r , life, to flourish, to build. A public benefit corporation that builds technology to serve people toward a long, flourishing life, and the civilization they build together. The white papers"
 },
 {
 "page": "Origins",
@@ -383,7 +383,7 @@ const KB: Chunk[] = [
 "page": "Connect",
 "title": "Connect: Connect.",
 "url": "/connect",
-"text": "Bluesky X LinkedIn GitHub Newsletter Contact Legal Please don't write about Advertising, sponsorship or paid placement. Removing or changing a documented finding without evidence. Unsolicited investment offers. A correction is reviewed when it comes with evidence that a published fact is wrong, and every correction is shown on the Transparency page."
+"text": "Bluesky X LinkedIn GitHub Newsletter Contact General. support@omaro.org Legal Legal and corrections. legal@omaro.org Press. press@omaro.org Please don't write about Advertising, sponsorship or paid placement. Removing or changing a documented finding without evidence. Unsolicited investment offers. A correction is reviewed when it comes with evidence that a published fact is wrong, and every correction is shown on the Transparency page."
 },
 {
 "page": "Donate",
