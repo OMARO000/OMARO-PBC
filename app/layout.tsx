@@ -20,7 +20,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <meta name="theme-color" content="#0D0D0C" />
         <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossOrigin="" />
-        <link rel="stylesheet" href="/assets/site.css?v=2026-11-27b" />
+        <link rel="stylesheet" href="/assets/site.css?v=2026-11-28a" />
       </head>
       <body>
         <a className="skip" href="#main">Skip to the page</a>

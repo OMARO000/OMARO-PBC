@@ -47,7 +47,7 @@ const KB: Chunk[] = [
 "page": "IRIS",
 "title": "IRIS: IRIS, the co-operating system for the internet.",
 "url": "/iris",
-"text": "Every app and website you use runs on rules someone else wrote. A co-operating system works on your side of those rules. It sits between you and everything you use, reads what each one says and watches what it does. Get IRIS IRIS reads the fine print for you. Privacy policies and terms become seven plain answers about your rights, each with the sentence it came from: selling your data, deleting it, training AI on it, going to court, how long it's kept, where it goes, and children's data. IRIS shows what's behind the page. The companies a site talks to, who is identifying your browser, who reads what you type, and what the site does that its policy never mentions. IRIS knows the company's record. Hindsight shows what governments and courts have decided about the company behind a site or app, with every source named. IRIS reads the code. On a public code repository, a plain reading of what the software does with people's data, scored on the HAI Standard's nine pillars. Everything is read on your device. IRIS sends nothing about you. The one thing that can leave your device is an address you ask about: a code repository's or a website's, when you ask IRIS to read its code or look up a company. How IRIS reads IRIS reads OMARO"
+"text": "Every app and website you use runs on rules someone else wrote. A co-operating system works on your side of those rules. It sits between you and everything you use, reads what each one says and watches what it does. Get IRIS Most services show you where your data leaked, then charge to remove it. IRIS starts earlier: before you sign up, buy or agree, it shows what a company does with your data and what it has been found doing, so you choose with the facts in front of you. IRIS reads the fine print for you. Privacy policies and terms become seven plain answers about your rights, each with the sentence it came from: selling your data, deleting it, training AI on it, going to court, how long it's kept, where it goes, and children's data. IRIS shows what's behind the page. The companies a site talks to, who is identifying your browser, who reads what you type, and what the site does that its policy never mentions. IRIS knows the company's record. Hindsight shows what governments and courts have decided about the company behind a site or app, with every source named. IRIS reads the code. On a public code repository, a plain reading of what the software does with people's data, scored on the HAI Standard's nine pillars. Everything is read on your device. IRIS sends nothing about you. The one thing that can leave your device is an address you ask about: a code repository's or a website's, when you ask IRIS to read its code or look up a company. How IRIS reads IRIS reads OMARO"
 },
 {
 "page": "IRIS",
@@ -353,7 +353,7 @@ const KB: Chunk[] = [
 "page": "Origins",
 "title": "Origins: The thinking behind the work.",
 "url": "/origins",
-"text": "OMARO began with one question: who holds the authority when a person uses technology? Four papers set out the answer and the standards that follow from it. The white papers"
+"text": "OMARO began with one question: who holds the authority when a person uses technology? Four papers set out the answer and the standards that follow from it. The name The white papers"
 },
 {
 "page": "Origins",
