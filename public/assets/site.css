@@ -311,3 +311,21 @@ details .prose { margin-top: 18px; }
 @media (max-width: 520px) { .entry { padding: 22px 20px; } }
 /* Mission: IRIS's reach, set apart from the argument around it */
 .pull { margin: 30px 0; padding: 4px 0 4px 22px; border-left: 2px solid var(--silver); font-size: 1.14em; line-height: 1.55; }
+
+/* ---------- the moving marks (assets/marks.js); reduced motion keeps the still marks ---------- */
+/* Home: the hero holds still while scrolling brings the points back into the dot */
+.hero.anim { height: 190vh; padding: 0; overflow-x: clip; }
+.hero.anim > .wrap { position: sticky; top: var(--head-h, 76px); min-height: calc(100vh - var(--head-h, 76px)); padding-top: 40px; padding-bottom: 40px; box-sizing: border-box; }
+.hero.anim .big-mark, .hero.anim .hero-text { position: relative; z-index: 1; }
+.hero.anim .big-mark .dot { opacity: 0; }
+.mark-canvas { position: absolute; top: 0; left: calc(50% - 50vw); width: 100vw; height: 100%; pointer-events: none; z-index: 0; }
+@media (max-width: 899px) { .hero.anim > .wrap { display: flex; flex-direction: column; justify-content: center; } }
+@media (max-width: 640px) { .hero.anim { height: 170vh; } }
+/* IRIS: the woven iris over the pupil, with a label for the strand under the pointer */
+.iris-stage { position: relative; }
+.iris-stage.woven .iris-mark .pupil { fill-opacity: 0; }
+.iris-canvas { position: absolute; z-index: 2; touch-action: pan-y; cursor: crosshair; }
+.iris-stage.held .iris-mark .pupil, .iris-stage.held .ip { animation-play-state: paused; }
+.iris-tip { position: absolute; z-index: 3; transform: translate(-50%, calc(-100% - 18px)); background: var(--panel-2); border: 1px solid var(--line-2); border-radius: 10px; padding: 8px 12px; font-size: 14px; line-height: 1.35; color: var(--text); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .15s var(--ease); text-align: left; }
+.iris-tip.on { opacity: 1; }
+.iris-tip-g { display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--stone); font-weight: 600; margin-bottom: 2px; }
