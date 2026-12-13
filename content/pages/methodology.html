@@ -107,7 +107,7 @@
 </table></div>
 <p>Questions and corrections: governance@omaro.org.</p></div></section>
 <section class="section" id="part-1"><div class="wrap read prose"><h2>IRIS Methodology, Part 1: Your rights, policy reading</h2>
-<p><em>OMARO PBC · Version 2.0 · November 2026 · Applies to the Firefox add-on from version 0.5.4</em></p>
+<p><em>OMARO PBC · Version 2.2 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61</em></p>
 <p>This part describes how IRIS finds a site's privacy policy and terms, how it reads them, how it decides each answer, and how its accuracy is measured. It is written so that anyone can check what IRIS does.</p>
 <h3>1. What IRIS reads</h3>
 <p>When you open IRIS on a site, it reads the site's <strong>policy set</strong>:</p>
@@ -123,6 +123,7 @@
 <li>archived or dated earlier versions of a policy, translated copies, and promotion rules ("Terms apply");</li>
 <li>blog, help and tag pages that talk about privacy without being a policy.</li>
 </ul>
+<p><strong>Help articles, when the policy is silent (2.2).</strong> Help pages are never read as the policy. There is one exception, and it is always labelled: when the privacy policy and terms say nothing at all about AI training or about deletion, IRIS reads the company's own help article on that subject (on the company's own domain, linked from its policy pages or its help center). An answer found there says so first: "Not in the privacy policy. Found in the company's help pages", with the page's title and address, and See why quotes its sentence. It answers only a tile the policy left silent, and never changes an answer the policy gave. Linux spends at most one fetch on it.</p>
 <h3>How pages are fetched</h3>
 <ul>
 <li>Pages are fetched by your own browser, without your cookies, so IRIS reads the same public policy anyone would see.</li>
@@ -160,6 +161,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Each answer leads with its question. Every Limited answer carries one plain line saying why, and a "See why" cue. An answer the policy is silent on carries "See what's missing": opened, it says what IRIS looked for. Silence is often the most telling answer, because the company has promised nothing either way.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -190,8 +192,8 @@
 </tr>
 <tr>
 <td>Going to court</td>
-<td>You keep that right</td>
-<td>Arbitration you can opt out of; courts with a short deadline to sue; courts but no class actions; courts but arbitration for some services</td>
+<td>You keep that right: any court, a court where you live, or consumer law that keeps one</td>
+<td>Arbitration you can opt out of; only the company's chosen courts; courts with a short deadline to sue; courts but no class actions; courts but arbitration for some services</td>
 <td>Arbitration only</td>
 </tr>
 <tr>
@@ -222,6 +224,8 @@
 <li><strong>A promise must cover your data.</strong> A promise about one item ("we will not sell your phone number", "we do not use email content to train models") never shows the whole tile as respected.</li>
 <li><strong>Exceptions win over the headline.</strong> "We do not sell your data other than for targeted advertising" is sharing for advertising. "You can delete your data, but we may not be able to delete some of it" is a limited right, unless every exception names a narrow reason: "we keep what the law requires, or what we need to collect fees you owe" leaves the right Respected. Nearly every policy names these exceptions, and the law allows them; IRIS shows them as evidence so you can judge them yourself.</li>
 <li><strong>The general rule wins over a narrow one.</strong> "IP addresses are deleted after 100 days" never outweighs "we keep information as long as necessary".</li>
+<li><strong>Their chosen courts are a condition.</strong> "Every case goes to the courts of San Francisco" keeps your right to sue, but on the company's ground and at your cost, so it shows "Only their chosen courts" (Limited). A general line that your statutory rights are unaffected names no court, so it doesn't change that.</li>
+<li><strong>Deleting doesn't undo training.</strong> When deleted data stays in AI models already trained, deletion shows Limited, with the line "You can delete it; anything already trained into their AI stays there."</li>
 <li><strong>The main terms decide court access.</strong> Arbitration written only in side terms for paid features or bookings shows "Courts, but arbitration for some services".</li>
 <li><strong>Headings, questions and examples about other companies state nothing.</strong></li>
 </ul>

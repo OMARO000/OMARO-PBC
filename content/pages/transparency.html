@@ -44,10 +44,10 @@
 <h2 id="documents">Company documents</h2>
 <p class="muted">OMARO's privacy policy, cookie policy and terms of use. They cover IRIS for Firefox, IRIS for Linux and this site. IRIS for Linux carries the same words inside the app; the Firefox add-on opens this page. These are drafts until an attorney has read them. Every change shows here the day it's made.</p>
   <div class="doc" id="privacy">
-    <div class="doc-head"><h3>Privacy policy</h3><span class="muted small">Draft 0.6, 2026-11-24</span></div>
+    <div class="doc-head"><h3>Privacy policy</h3><span class="muted small">Draft 0.7, 2026-12-12</span></div>
     <p class="row"><a class="btn" href="/downloads/omaro-privacy-policy.pdf" download>Download the PDF</a></p>
-    <p class="mono small muted" style="overflow-wrap:anywhere">SHA-256 of the PDF: 1657769cd8bc54d2da8d776646e9c0e582ea47881472c6dc1a70df3ca5fc0f95</p>
-    <details><summary>Read it here</summary><div class="prose"><p><strong>Draft 0.6, 2026-11-24</strong> (0.6: the summary and Where data is kept name the account; 0.5: accounts, what an account sends and what our account server keeps; 0.4: in Firefox, the sentence that set each answer is kept with each policy's fingerprint; 0.3: problem reports sent with Send to OMARO). Kept up to date as IRIS is built; reviewed by an attorney before IRIS is listed anywhere. Applies to IRIS for Firefox, IRIS for Linux, IRIS for GrapheneOS when it ships, OMARO's website and OMARO's code server.</p>
+    <p class="mono small muted" style="overflow-wrap:anywhere">SHA-256 of the PDF: 1e191c9ff4ea773bb3e5ade9de6d24a0d1a0525b3fd0de75254ee26de93afd7b</p>
+    <details><summary>Read it here</summary><div class="prose"><p><strong>Draft 0.7, 2026-12-12</strong> (0.7: IRIS's chat on our website; 0.6: the summary and Where data is kept name the account; 0.5: accounts, what an account sends and what our account server keeps; 0.4: in Firefox, the sentence that set each answer is kept with each policy's fingerprint; 0.3: problem reports sent with Send to OMARO). Kept up to date as IRIS is built; reviewed by an attorney before IRIS is listed anywhere. Applies to IRIS for Firefox, IRIS for Linux, IRIS for GrapheneOS when it ships, OMARO's website and OMARO's code server.</p>
 <p><strong>In short:</strong> IRIS runs on your device and keeps what it learns there. Without an account, OMARO collects no personal data about you. We never sell your data, never share it for advertising, and never use it to train any AI model. Four things leave your device, and only when you press a button for them: the address of a code repository you ask IRIS to read, a website's address when you ask for its public code, your network address when you ask IRIS to check your connection from outside, and a problem report you choose to send. If you make an account, which is optional, it holds a number with no email, name or phone, and anything it syncs is locked on your device so OMARO can't read it.</p>
 <h3>Who we are</h3>
 <p>OMARO PBC is a public benefit corporation. Its public benefit is technology that returns authority to people. IRIS is its product: IRIS, the co-operating system for the internet. In this policy, "we" and "OMARO" mean OMARO PBC, and "you" means the person using IRIS or visiting our website.</p>
@@ -77,9 +77,10 @@
 <li><strong>Accounts, if you make one:</strong> a keyed fingerprint of your number (never the number itself), the public key made from your 12 words, your two-step key if you turn it on, each device's name, kind and dates, a fingerprint of each device's sign-in, your plan and its end date, the codes you redeemed, and your synced copies, which are locked and can't be read by OMARO. No IP addresses and no logs of who asked. Close my account deletes all of it.</li>
 <li>We keep no browsing history, no analytics and no logs that name you.</li>
 </ul>
-<p>The companies we rely on to run the server keep their own records under their own policies: Render hosts the code server and its database in the United States, Anthropic runs the AI model that reads public code, and Vercel hosts our website. We send them only what this policy describes. We have asked none of them to keep anything about you, and we will tell you here if that changes.</p>
+<p>The companies we rely on to run the server keep their own records under their own policies: Render hosts the code server and its database in the United States, Anthropic runs the AI model that reads public code and writes the answers in our website's chat, Upstash holds the chat's unanswered questions for 30 days, and Vercel hosts our website. We send them only what this policy describes. We have asked none of them to keep anything about you, and we will tell you here if that changes.</p>
 <h3>Our website</h3>
 <p>Our website sets no cookies and runs no analytics, advertising or tracking scripts. See our cookie policy.</p>
+<p><strong>IRIS's chat on our website.</strong> When you type a question to IRIS on our website, the question goes to Anthropic's AI model so it can write the answer. When IRIS can't answer a question, we keep that question as text alone, with no network address or anything else that could identify you, for 30 days so we can improve the answers, and then it is deleted. That text is held by Upstash in the United States. Nothing else from the chat is kept: everything else is gone once the answer arrives.</p>
 <h3>What we never do</h3>
 <ul>
 <li>We never sell your data, and we never share it with advertisers, data brokers or anyone else.</li>
@@ -130,10 +131,10 @@
 <p>governance@omaro.org</p></div></details>
   </div>
   <div class="doc" id="terms">
-    <div class="doc-head"><h3>Terms of use</h3><span class="muted small">Draft 0.1, 2026-11-19</span></div>
+    <div class="doc-head"><h3>Terms of use</h3><span class="muted small">Draft 0.2, 2026-12-12</span></div>
     <p class="row"><a class="btn" href="/downloads/omaro-terms.pdf" download>Download the PDF</a></p>
-    <p class="mono small muted" style="overflow-wrap:anywhere">SHA-256 of the PDF: 8b6972bf08db9e14b7d21b8eeada862b2decb82b79f339ecff804d062ce22f19</p>
-    <details><summary>Read it here</summary><div class="prose"><p><strong>Draft 0.1, 2026-11-19.</strong> Kept up to date as IRIS is built; reviewed by an attorney before IRIS is listed anywhere. These terms cover IRIS for Firefox, IRIS for Linux, IRIS for GrapheneOS when it ships, OMARO's website and OMARO's code server.</p>
+    <p class="mono small muted" style="overflow-wrap:anywhere">SHA-256 of the PDF: f862edf17635624c2e2a0cbf5c1f0fc795810c05034e91c935b53280ca61e804</p>
+    <details><summary>Read it here</summary><div class="prose"><p><strong>Draft 0.2, 2026-12-12</strong> (0.2: accounts and plans, in line with the privacy policy; 0.1, 2026-11-19). Kept up to date as IRIS is built; reviewed by an attorney before IRIS is listed anywhere. These terms cover IRIS for Firefox, IRIS for Linux, IRIS for GrapheneOS when it ships, OMARO's website and OMARO's code server.</p>
 <p><strong>In short:</strong> IRIS is free. Its code is licensed under the Mozilla Public License 2.0 and is published when IRIS is listed. You own what you make with it. We will tell you before these terms change, and you can take us to court where you live.</p>
 <h3>Who these terms are between</h3>
 <p>These terms are between you and OMARO PBC, a public benefit corporation ("OMARO", "we"). By installing IRIS or using our code server you agree to them. If you don't agree, you can remove IRIS at any time.</p>
@@ -147,8 +148,8 @@
 <p>You own the reports, notes and exports you make with IRIS. You keep ownership of all rights in your content. We claim no licence to it, because it stays on your device and never reaches us. When you send us a problem report or a message, we use it only to answer you and fix IRIS, and you can ask us to delete it.</p>
 <h3>Using the code server fairly</h3>
 <p>The code server reads public code for everyone, so each network has a limit on new readings per hour and the server has a limit per day. You agree not to work around those limits, attack the server or use it to read code you have no right to read. If you break these rules, we may suspend your access to the code server from the network address involved, and you can appeal the decision by writing to governance@omaro.org. We will tell you why when you write, and we answer every appeal within 30 days.</p>
-<h3>No accounts and no payment</h3>
-<p>IRIS needs no account, so there is no account for us to close. IRIS is free. It has no subscription, it does not automatically renew, and there is nothing to cancel. If we ever offer a paid plan, it will have its own terms, you will be able to cancel it at any time from within IRIS, and it will never take away what the free version does today.</p>
+<h3>Accounts and payment</h3>
+<p>IRIS works without an account. An account is optional: it is a 16-digit number with no email, name or phone, and you can delete it and everything it holds at any time with Close my account, as our privacy policy describes. Today IRIS is free on every channel. It has no subscription, it does not automatically renew, and there is nothing to cancel. When paid plans open, each will have its own terms, you will be able to cancel at any time from within IRIS, and no plan will ever take away what the free version does.</p>
 <h3>Changes to these terms</h3>
 <p>We will tell you about changes to these terms at least 30 days before they take effect, in IRIS itself and on our website. If you don't accept a change, you can stop using IRIS before it takes effect; what you already have keeps working under the terms you agreed to.</p>
 <h3>If something goes wrong</h3>
