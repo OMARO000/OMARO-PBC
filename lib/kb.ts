@@ -11,7 +11,7 @@ const KB: Chunk[] = [
 "page": "Home",
 "title": "Home: Agency, Returned.",
 "url": "/",
-"text": "OMARO builds technology that puts authority back with the people who use it. The first thing we've built is IRIS, the co-operating system for the internet. Get IRIS Our mission What OMARO is"
+"text": "OMARO builds technology that puts authority back with the people who use it. The first thing we've built is IRIS by OMARO, the co-operating system for the internet. Get IRIS Our mission What OMARO is"
 },
 {
 "page": "Home",
@@ -42,6 +42,12 @@ const KB: Chunk[] = [
 "title": "Home: Keep it independent.",
 "url": "/",
 "text": "OMARO takes no advertising and sells no data. As a young company, it runs on support from the people who want IRIS to exist. Donations fund the work and buy no plan. Donate"
+},
+{
+"page": "IRIS",
+"title": "IRIS",
+"url": "/iris",
+"text": "IRIS by OMARO"
 },
 {
 "page": "IRIS",
