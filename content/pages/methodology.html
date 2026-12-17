@@ -107,7 +107,7 @@
 </table></div>
 <p>Questions and corrections: governance@omaro.org.</p></div></section>
 <section class="section" id="part-1"><div class="wrap read prose"><h2>IRIS Methodology, Part 1: Your rights, policy reading</h2>
-<p><em>OMARO PBC · Version 2.2 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61</em></p>
+<p><em>OMARO PBC · Version 2.3 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61; 2.3 (selling and sharing told apart) from add-on 0.9.60 and Linux 0.1.66</em></p>
 <p>This part describes how IRIS finds a site's privacy policy and terms, how it reads them, how it decides each answer, and how its accuracy is measured. It is written so that anyone can check what IRIS does.</p>
 <h3>1. What IRIS reads</h3>
 <p>When you open IRIS on a site, it reads the site's <strong>policy set</strong>:</p>
@@ -182,7 +182,7 @@
 <td>Selling your data</td>
 <td>Not sold</td>
 <td>Shared with partners for advertising, or a denial hedged around the legal meaning</td>
-<td>Sold, or the policy says its sharing counts as a sale</td>
+<td>Sold, or the policy says its sharing counts as a sale, with or without a way to opt out</td>
 </tr>
 <tr>
 <td>Deleting your data</td>
@@ -220,6 +220,8 @@
 <p>IRIS splits every page into sentences and matches each one against written rules for each question. The rules are public in the IRIS source code. A few principles decide most cases:</p>
 <ul>
 <li><strong>Only the company's own practice counts.</strong> Rules for users ("you may not use the content to train a model", "you may not sell your account") never count as what the company does.</li>
+<li><strong>Selling and sharing are told apart.</strong> The tile says "Not sold, but shared with others" only when the policy itself says it doesn't sell. When a policy describes sharing for advertising and never mentions selling, the tile says so: "Shared; doesn't say if it's sold". A policy that denies selling only in some defined sense reads "Shared; "not sold" has conditions".</li>
+<li><strong>Selling with an opt-out is At risk.</strong> Data is sold from the first day until a person finds the setting, and opting out brings nothing back. The tile reads "Sold unless you opt out".</li>
 <li><strong>Notices about the law are never admissions.</strong> A list of your rights ("you may opt out of the sale of your data") or a hypothetical ("were we ever to sell...") never shows the company sells. A plain admission ("we sell or share your information as follows") does.</li>
 <li><strong>A promise must cover your data.</strong> A promise about one item ("we will not sell your phone number", "we do not use email content to train models") never shows the whole tile as respected.</li>
 <li><strong>Exceptions win over the headline.</strong> "We do not sell your data other than for targeted advertising" is sharing for advertising. "You can delete your data, but we may not be able to delete some of it" is a limited right, unless every exception names a narrow reason: "we keep what the law requires, or what we need to collect fees you owe" leaves the right Respected. Nearly every policy names these exceptions, and the law allows them; IRIS shows them as evidence so you can judge them yourself.</li>
