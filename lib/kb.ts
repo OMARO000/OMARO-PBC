@@ -39,7 +39,7 @@ const KB: Chunk[] = [
 },
 {
 "page": "Home",
-"title": "Home: Keep it independent.",
+"title": "Home: Help us build IRIS.",
 "url": "/",
 "text": "OMARO takes no advertising and sells no data. As a young company, it runs on support from the people who want IRIS to exist. Donations fund the work and buy no plan. Donate"
 },
@@ -405,7 +405,7 @@ const KB: Chunk[] = [
 },
 {
 "page": "Donate",
-"title": "Donate: Keep it independent.",
+"title": "Donate: Help us build IRIS.",
 "url": "/donate",
 "text": "OMARO takes no advertising and sells no data. As a young company, it runs on support from the people who want IRIS to exist. Donations fund the work and buy no plan. Card. Any amount, once or monthly, processed by Stripe. OMARO never sees or stores your card number. Bitcoin. On-chain, to an address published here with its QR code. Monero. The most private way to give. The address will be published here with its QR code. OMARO is a public benefit corporation, so donations aren't tax-deductible. Every donation total will be reported on the Transparency page."
 },
