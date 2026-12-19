@@ -1,12 +1,12 @@
 {
  "format": "omaro-releases/1",
- "written": "2026-12-18T15:51Z",
+ "written": "2026-12-19T15:04Z",
  "channels": [
   {
    "id": "firefox",
    "name": "IRIS Lite for Firefox",
-   "version": "0.9.62",
-   "date": "2026-12-18",
+   "version": "0.9.72",
+   "date": "2026-12-19",
    "public": false
   },
   {
