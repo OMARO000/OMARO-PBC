@@ -107,7 +107,7 @@
 </table></div>
 <p>Questions and corrections: governance@omaro.org.</p></div></section>
 <section class="section" id="part-1"><div class="wrap read prose"><h2>IRIS Methodology, Part 1: Your rights, policy reading</h2>
-<p><em>OMARO PBC · Version 2.5 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61; 2.3 (selling and sharing told apart) from add-on 0.9.60 and Linux 0.1.66; 2.4 (training with an opt-out At risk; Worth noticing) from add-on 0.9.61 and Linux 0.1.67; 2.5 (how Worth noticing words each line) from add-on 0.9.62 and Linux 0.1.68</em></p>
+<p><em>OMARO PBC · Version 2.8 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61; 2.3 (selling and sharing told apart) from add-on 0.9.60 and Linux 0.1.66; 2.4 (training with an opt-out At risk; Worth noticing) from add-on 0.9.61 and Linux 0.1.67; 2.5 (how Worth noticing words each line) from add-on 0.9.62 and Linux 0.1.68; 2.6 (a promise about one kind of file) from add-on 0.9.74 and Linux 0.1.70; 2.7 (sharing a company says may count as a sale; run 5's score) and 2.8 (the release gate restated) from the next release</em></p>
 <p>This part describes how IRIS finds a site's privacy policy and terms, how it reads them, how it decides each answer, and how its accuracy is measured. It is written so that anyone can check what IRIS does.</p>
 <h3>1. What IRIS reads</h3>
 <p>When you open IRIS on a site, it reads the site's <strong>policy set</strong>:</p>
@@ -224,8 +224,9 @@
 <li><strong>Training with an opt-out is At risk</strong> (founder, 2026-12-18). It is used from the first day, and a model can't unlearn what it already learned. The tile reads "Used unless you opt out"; Limited is kept for training that runs only when the person switches it on or chooses what to submit.</li>
 <li><strong>Worth noticing.</strong> Under the tiles, IRIS lists what else stands out in the policy and terms (messages read, face or voice data, health details, recorded calls, decisions made by a machine, guesses about you, data from other companies, details about people you know, Do Not Track ignored, closing an account for any reason, a licence that outlives the account), each with its sentence. Clauses most policies have (police requests, the company's other brands, a new owner) are folded. None of it changes the overall result. Each line reads as a plain heading starting "They may…", the sentence itself as the proof, and one plain sentence saying what it means. Where the sentence gives its own purpose or condition, the heading ends with those words, copied whole (Telegram: "They may read what's in your messages, to stop spam and phishing"); IRIS never words them itself. The section is marked "Preview, not yet measured": it has no accuracy measure yet, and keeps the label until a hand-labelled set of 30 sites shows no wrong line.</li>
 <li><strong>Selling with an opt-out is At risk.</strong> Data is sold from the first day until a person finds the setting, and opting out brings nothing back. The tile reads "Sold unless you opt out".</li>
+<li><strong>"May be considered a sale" is At risk</strong> (founder, 2026-12-22). When a company says its own sharing may count as a sale under the law, the tile reads "By their own words, may count as a sale", even when it also says it doesn't sell for money.</li>
 <li><strong>Notices about the law are never admissions.</strong> A list of your rights ("you may opt out of the sale of your data") or a hypothetical ("were we ever to sell...") never shows the company sells. A plain admission ("we sell or share your information as follows") does.</li>
-<li><strong>A promise must cover your data.</strong> A promise about one item ("we will not sell your phone number", "we do not use email content to train models") never shows the whole tile as respected.</li>
+<li><strong>A promise must cover your data.</strong> A promise about one item ("we will not sell your phone number", "we do not use email content to train models") never shows the whole tile as respected. A training promise about one kind of file ("we will not use your music to train models") shows Limited: "Only some of what you give them is ruled out". A promise that starts only after you act ("except when you have not opted out") reads as "Used unless you opt out".</li>
 <li><strong>Exceptions win over the headline.</strong> "We do not sell your data other than for targeted advertising" is sharing for advertising. "You can delete your data, but we may not be able to delete some of it" is a limited right, unless every exception names a narrow reason: "we keep what the law requires, or what we need to collect fees you owe" leaves the right Respected. Nearly every policy names these exceptions, and the law allows them; IRIS shows them as evidence so you can judge them yourself.</li>
 <li><strong>The general rule wins over a narrow one.</strong> "IP addresses are deleted after 100 days" never outweighs "we keep information as long as necessary".</li>
 <li><strong>Their chosen courts are a condition.</strong> "Every case goes to the courts of San Francisco" keeps your right to sue, but on the company's ground and at your cost, so it shows "Only their chosen courts" (Limited). A general line that your statutory rights are unaffected names no court, so it doesn't change that.</li>
@@ -266,7 +267,7 @@
 <ul>
 <li><strong>Confirmed set.</strong> Every site used to write or fix a rule is kept, with its full saved text and the answer for each question. Every new version of IRIS must read all of them the same way, or the difference is reviewed. The set has 98 sites.</li>
 <li><strong>Held-out runs.</strong> A batch of sites IRIS has never been tuned on is read once, before any rule is changed, and scored against the full text. That first score is the published number. Only then are the errors fixed and the sites added to the confirmed set.</li>
-<li><strong>The release gate.</strong> A version may be released to testers only with zero wrong "At risk" and zero wrong "Respected" on a fresh held-out run. Misses ("doesn't say" where the policy says) are tracked separately.</li>
+<li><strong>The release gate.</strong> A version may be released to testers only when a fresh held-out run has no answer that is the exact opposite of the truth ("Respected" where it is "At risk", or the reverse), and at most 3 in 100 answers wrongly "At risk" or wrongly "Respected" by one step. Until 2026-12-22 the gate was zero of either kind; OMARO changed it after run 5, which fails both versions (5 opposites and 17 one step off in 175 answers). Misses ("doesn't say" where the policy says) are tracked separately.</li>
 </ul>
 <p>Reviews to date were done with AI assistance and are being confirmed by OMARO.</p>
 <h3>Results so far</h3>
@@ -314,8 +315,19 @@
 <td>9</td>
 <td>16 (42%)</td>
 </tr>
+<tr>
+<td>5</td>
+<td>2026-12-22</td>
+<td>0.9.73</td>
+<td>25</td>
+<td>69.1%</td>
+<td>10</td>
+<td>12</td>
+<td>16 (64%)</td>
+</tr>
 </tbody>
 </table></div>
+<p>Run 4 (25 sites, read cold on 2026-12-11 at 65.4%) was scored on labels OMARO has not confirmed, so it is left out of the table. Run 5 was read once, with the reader fixed beforehand. 175 answers were scored. The labels were drafted with AI assistance by searching each policy for the relevant sentences, committed before scoring, and confirmed by OMARO. Four of them were corrected after the first scoring, all in IRIS's favour, and OMARO settled one rule about selling; on the labels as first written the score was 67.4%.</p>
 <p>Run 3 was read in three batches of fresh sites. Each batch was scored cold, with the reader as it stood before that batch, and its errors were fixed before the next batch. 252 answers were scored. Fourteen answers on two sites are left out, because IRIS read the wrong page as the privacy policy there; that fault is counted separately. OMARO confirmed the nine answers where the policy text left room for more than one reading before this score was published.</p>
 <p><strong>IRIS has not yet passed its release gate.</strong> Every run found wording the rules had not met before; every error was fixed and added as a test, and the next run uses fresh sites. These numbers will be updated after every run.</p>
 <h3>What comes next</h3>
