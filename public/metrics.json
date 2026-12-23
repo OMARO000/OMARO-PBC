@@ -1,9 +1,9 @@
 {
  "format": "omaro-metrics/1",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "note": "Counted from IRIS's own builds and published tests. This site counts no visitors.",
  "figures": {
-  "tests": 773,
+  "tests": 775,
   "accuracy": "79.0%",
   "accuracy_run": "Held-out run 3, published 2026-11-21",
   "gold_sites": 98,
