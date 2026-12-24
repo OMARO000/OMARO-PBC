@@ -9,7 +9,7 @@
   </div>
 </section>
 <section class="section" id="part-0"><div class="wrap read prose"><h2>Preamble</h2>
-<p><em>OMARO PBC · Version 2.0 · November 2026 · Read first</em></p>
+<p><em>OMARO PBC · Version 2.2 · December 2026 · Read first</em></p>
 <h3>Why IRIS exists</h3>
 <p>Every website and app you use comes with rules about you: what it collects, who it sells to, whether it trains AI on what you write, whether you can ever take it to court. Those rules are real and they bind you. They are also written for lawyers, spread across several long pages, and changed without much notice. Almost nobody reads them, and the people who do rarely understand what they agreed to.</p>
 <p>OMARO's principle is short: <strong>clarity returns agency.</strong> You can only decide for yourself what you understand. IRIS reads the fine print and shows you, in plain words, what it means for you, with the exact sentence behind every answer.</p>
@@ -17,10 +17,10 @@
 <h3>Commitments that hold across every part</h3>
 <p>These apply to every layer this series describes, now and later.</p>
 <ol>
-<li><strong>Reading happens on your device.</strong> IRIS fetches the policy pages of the site you are on and reads them on your computer or phone. Nothing about what you visit is sent to OMARO.</li>
+<li><strong>Reading happens on your device.</strong> IRIS fetches the policy pages of the site you are on and reads them on your computer or phone. IRIS sends OMARO nothing about what you visit unless you press a button that says what it sends, such as Read the code or Send to OMARO.</li>
 <li><strong>Every answer shows its sentence.</strong> A tile that says "At risk" links to the sentence in the policy that decided it, and to the page it came from. You can check every answer yourself.</li>
 <li><strong>IRIS says when it couldn't read.</strong> If a page sits behind a login, is built by scripts IRIS could not run, is in a language IRIS does not read yet, or is blocked by a bot check, IRIS says so, page by page. It never shows a result it did not earn.</li>
-<li><strong>Precision comes before coverage.</strong> A wrong "At risk" frightens people for nothing; a wrong "Respected" reassures them falsely. Both count as release-blocking errors. When the wording is unclear, IRIS says the policy doesn't say, rather than guessing.</li>
+<li><strong>Precision comes before coverage.</strong> A wrong "At risk" frightens people for nothing; a wrong "Respected" reassures them falsely. A release waits until no answer is the exact opposite of the truth, and at most 3 in 100 are wrong by one step in either direction (Part 1, section 5). When the wording is unclear, IRIS says the policy doesn't say, rather than guessing.</li>
 <li><strong>Accuracy is measured on sites IRIS has never seen, and published.</strong> The method and the current numbers are in Part 1.</li>
 <li><strong>IRIS reports what a policy says.</strong> It gives no legal advice and makes no finding that a company follows or breaks any law. What a company does can differ from what its policy says; IRIS reads the policy.</li>
 <li><strong>No advertising, no data sales, no tracking of the people who use IRIS.</strong> OMARO is funded by people who choose to pay for it.</li>
@@ -57,7 +57,7 @@
 <h3>Other languages</h3>
 <p>IRIS reads English policies today. Reading other languages will happen on your device, as reading does now. Plain names are authored for each language by people who think in it; they are never machine-translated, because a phrase that is correct but carries no meaning to its reader is just a different kind of jargon.</p>
 <h3>The series</h3>
-<p>IRIS works in layers, each named for what it shows you: <strong>Your rights</strong> and <strong>Your agreement</strong> read policies and terms, <strong>What this page runs</strong> reads what a page loads and does, <strong>Read the code</strong> reads a public code repository, <strong>Company record</strong> keeps the documented enforcement record, the <strong>HAI Standard</strong> measures how a company's AI behaves, and <strong>Infrastructure</strong> shows who hosts and delivers the service. The HAI Standard is the one layer with its own name, because it is a standard organizations are measured against.</p>
+<p>IRIS works in layers, each named for what it shows you: <strong>Your rights</strong> and <strong>Your agreement</strong> read policies and terms, <strong>What this page runs</strong> reads what a page loads and does, <strong>Read the code</strong> reads a public code repository, <strong>Hindsight</strong> keeps what governments and courts have found about a company, the <strong>HAI Standard</strong> measures how a company's AI behaves, and <strong>Infrastructure</strong> shows who hosts and delivers the service. The HAI Standard is the one layer with its own name, because it is a standard organizations are measured against.</p>
 <p>The preamble and all seven parts make one document, the IRIS Methodology, published as one page and one PDF. Each part joins it when the layer it describes ships, so the document only ever describes what IRIS does today.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -85,7 +85,7 @@
 </tr>
 <tr>
 <td>4</td>
-<td>Company record: documented enforcement records about the company</td>
+<td>Hindsight: documented enforcement records about the company</td>
 <td>When the layer ships</td>
 </tr>
 <tr>
@@ -101,13 +101,15 @@
 <tr>
 <td>7</td>
 <td>Governance: corrections, disputes and right of reply</td>
-<td>Before organization evaluations begin</td>
+<td>Disputes about a reading: Part 1, section 7, before the alpha. The rest before organization evaluations begin</td>
 </tr>
 </tbody>
 </table></div>
-<p>Questions and corrections: governance@omaro.org.</p></div></section>
+<p>Questions and corrections: governance@omaro.org.</p>
+<p><em>2.2, December 2026: a company that disputes a reading gets an answer within 30 days (decision 508).</em></p>
+<p><em>2.1, December 2026: read together with OMARO's other documents (decision 507). The release rule matches Part 1, the record of enforcement has its public name, Hindsight, and commitment 1 names the buttons that send something.</em></p></div></section>
 <section class="section" id="part-1"><div class="wrap read prose"><h2>IRIS Methodology, Part 1: Your rights, policy reading</h2>
-<p><em>OMARO PBC · Version 2.8 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61; 2.3 (selling and sharing told apart) from add-on 0.9.60 and Linux 0.1.66; 2.4 (training with an opt-out At risk; Worth noticing) from add-on 0.9.61 and Linux 0.1.67; 2.5 (how Worth noticing words each line) from add-on 0.9.62 and Linux 0.1.68; 2.6 (a promise about one kind of file) from add-on 0.9.74 and Linux 0.1.70; 2.7 (sharing a company says may count as a sale; run 5's score) and 2.8 (the release gate restated) from the next release</em></p>
+<p><em>OMARO PBC · Version 2.12 · December 2026 · Applies to the Firefox add-on from version 0.5.4; 2.1 from add-on 0.9.49 and Linux 0.1.60; 2.2 from add-on 0.9.50 and Linux 0.1.61; 2.3 (selling and sharing told apart) from add-on 0.9.60 and Linux 0.1.66; 2.4 (training with an opt-out At risk; Worth noticing) from add-on 0.9.61 and Linux 0.1.67; 2.5 (how Worth noticing words each line) from add-on 0.9.62 and Linux 0.1.68; 2.6 (a promise about one kind of file) from add-on 0.9.74 and Linux 0.1.70; 2.7 (sharing a company says may count as a sale; run 5's score), 2.8 (the release gate restated), 2.9 (read together with OMARO's other documents, decision 507: the answers table and the result names match the rulings below them) and 2.10 (a company's right to dispute a reading; a differing policy text is a notice, decision 508) from the next release</em></p>
 <p>This part describes how IRIS finds a site's privacy policy and terms, how it reads them, how it decides each answer, and how its accuracy is measured. It is written so that anyone can check what IRIS does.</p>
 <h3>1. What IRIS reads</h3>
 <p>When you open IRIS on a site, it reads the site's <strong>policy set</strong>:</p>
@@ -126,13 +128,14 @@
 <p><strong>Help articles, when the policy is silent (2.2).</strong> Help pages are never read as the policy. There is one exception, and it is always labelled: when the privacy policy and terms say nothing at all about AI training or about deletion, IRIS reads the company's own help article on that subject (on the company's own domain, linked from its policy pages or its help center). An answer found there says so first: "Not in the privacy policy. Found in the company's help pages", with the page's title and address, and See why quotes its sentence. It answers only a tile the policy left silent, and never changes an answer the policy gave. Linux spends at most one fetch on it.</p>
 <h3>How pages are fetched</h3>
 <ul>
-<li>Pages are fetched by your own browser, without your cookies, so IRIS reads the same public policy anyone would see.</li>
+<li>IRIS's own requests go out from your browser without your cookies, so IRIS reads the same public policy anyone would see.</li>
 <li>PDFs are read with the open PDF.js reader bundled inside IRIS.</li>
-<li>Pages built entirely by scripts can be read in a hidden background tab if you turn on <strong>full reading</strong> (Firefox asks your permission once).</li>
-<li>IRIS identifies itself honestly: it uses your normal browser and never disguises its requests or rotates fake identifiers.</li>
+<li>Pages built entirely by scripts can be read in a hidden background tab if you turn on <strong>full reading</strong> (Firefox asks your permission once). That tab opens as it would for you, with your cookies for that site.</li>
+<li>IRIS never disguises itself: it uses your normal browser, and it never fakes or rotates identifiers.</li>
 </ul>
 <h3>When IRIS can't read a page</h3>
-<p>IRIS lists every linked page it could not read and why: it couldn't be opened, sits behind a login, is built with scripts, is in another language, or was stopped by a bot check. If IRIS reached the privacy policy through a link and could read fewer than 35 sentences of it, it says so and shows no result. When you are on the policy page itself, it shows the result with a note that the policy is unusually short.</p>
+<p>IRIS lists every linked page it could not read and why: it couldn't be opened, sits behind a login, is built with scripts, is in another language, or was stopped by a bot check. If IRIS reached the privacy policy through a link and could read fewer than 35 sentences of it, it says so and shows no result. A short policy that IRIS has read to its end in a hidden tab counts as whole, with a note that it is unusually short. When you are on the policy page itself, it shows the result with a note that the policy is unusually short.</p>
+<p>When IRIS holds two copies of the same policy and a sentence differs between them, it says so, shows both sentences and says which copy its answers come from. It gives no reason. Dates, counters and page furniture never count.</p>
 <h3>2. The seven answers</h3>
 <p>IRIS answers seven questions about your rights. Each answer has one of four states:</p>
 <div class="table-wrap"><table>
@@ -174,14 +177,14 @@
 <tbody>
 <tr>
 <td>Training AI on your data</td>
-<td>Not used, or only with your opt-in</td>
-<td>Used unless you opt out</td>
-<td>Used, with no way to opt out</td>
+<td>Not used, or used only after you opt in</td>
+<td>Used when a setting is on and the policy doesn't say you were the one to switch it on, only on what you choose to submit, or only some of what you give them is ruled out</td>
+<td>Used, with or without a way to opt out</td>
 </tr>
 <tr>
 <td>Selling your data</td>
 <td>Not sold</td>
-<td>Shared with partners for advertising, or a denial hedged around the legal meaning</td>
+<td>Shared with others, with or without a word on selling, or a denial hedged around the legal meaning</td>
 <td>Sold, or the policy says its sharing counts as a sale, with or without a way to opt out</td>
 </tr>
 <tr>
@@ -251,22 +254,25 @@
 <td><strong>Review recommended</strong></td>
 <td>Anything is limited, at risk or not stated, short of the above</td>
 </tr>
+<tr>
+<td><strong>Your rights respected</strong></td>
+<td>All seven answers are respected</td>
+</tr>
 </tbody>
 </table></div>
-<p>A right the policy says nothing about keeps a site from "Your rights protected". Silence is either a choice or an oversight, and the standard asks that every right be met in writing.
-| <strong>Your rights respected</strong> | All seven answers are respected |</p>
+<p>A right the policy says nothing about keeps a site from "Your rights respected". Silence is either a choice or an oversight, and the standard asks that every right be met in writing.</p>
 <p>Hidden tiles (Settings → Tiles to show) still count toward the overall result.</p>
 <h3>Evidence</h3>
 <p>Open any tile to see what the question means, what this policy does, up to three sentences that decided it, and the page each came from. "Copy findings" puts the whole reading on your clipboard; "Save for review" saves the reading and the full text of every page read to your own computer. Nothing is sent anywhere.</p>
 <h3>3. Policy changes</h3>
 <p>With policy change alerts on (Settings), IRIS remembers on your device a fingerprint (a SHA-256 hash) of each privacy policy you check and what each answer was. When the policy changes, it tells you which answers changed. "Forget everything IRIS remembers" clears this.</p>
 <h3>4. Pre-read readings</h3>
-<p>OMARO will publish readings of popular sites prepared ahead of time, signed so that IRIS can prove they came from OMARO and were not altered. IRIS uses a pre-read only when it cannot read the live policy itself, labels it with the date it was read, and tells you when the live policy differs from the version OMARO read. A dataset that fails its signature check is never used.</p>
+<p>OMARO will publish readings of popular sites prepared ahead of time, signed so that IRIS can prove they came from OMARO and were not altered. IRIS uses a pre-read only when it cannot read the live policy itself, labels it with the date it was read, and tells you when the live policy differs from the version OMARO read. That is a notice only: the overall result comes from the seven answers alone. A dataset that fails its signature check is never used.</p>
 <h3>5. Accuracy</h3>
 <h3>How it is measured</h3>
 <ul>
-<li><strong>Confirmed set.</strong> Every site used to write or fix a rule is kept, with its full saved text and the answer for each question. Every new version of IRIS must read all of them the same way, or the difference is reviewed. The set has 98 sites.</li>
-<li><strong>Held-out runs.</strong> A batch of sites IRIS has never been tuned on is read once, before any rule is changed, and scored against the full text. That first score is the published number. Only then are the errors fixed and the sites added to the confirmed set.</li>
+<li><strong>Confirmed set.</strong> Every site used to write or fix a rule is kept, with its full saved text and the answer for each question. Every new version of IRIS must read all of them the same way, or the difference is reviewed. Its core is 98 sites; the held-out sites are rerun with every version too.</li>
+<li><strong>Held-out runs.</strong> A batch of sites IRIS has never been tuned on is read once, before any rule is changed, and scored against the full text. That first score is the published number. Only then are the errors fixed. The first two runs joined the confirmed set. Later ones are kept as their own sets, and runs 4 and 5 stay out of the reading model's training so it can be tested on them.</li>
 <li><strong>The release gate.</strong> A version may be released to testers only when a fresh held-out run has no answer that is the exact opposite of the truth ("Respected" where it is "At risk", or the reverse), and at most 3 in 100 answers wrongly "At risk" or wrongly "Respected" by one step. Until 2026-12-22 the gate was zero of either kind; OMARO changed it after run 5, which fails both versions (5 opposites and 17 one step off in 175 answers). Misses ("doesn't say" where the policy says) are tracked separately.</li>
 </ul>
 <p>Reviews to date were done with AI assistance and are being confirmed by OMARO.</p>
@@ -328,8 +334,8 @@
 </tbody>
 </table></div>
 <p>Run 4 (25 sites, read cold on 2026-12-11 at 65.4%) was scored on labels OMARO has not confirmed, so it is left out of the table. Run 5 was read once, with the reader fixed beforehand. 175 answers were scored. The labels were drafted with AI assistance by searching each policy for the relevant sentences, committed before scoring, and confirmed by OMARO. Four of them were corrected after the first scoring, all in IRIS's favour, and OMARO settled one rule about selling; on the labels as first written the score was 67.4%.</p>
-<p>Run 3 was read in three batches of fresh sites. Each batch was scored cold, with the reader as it stood before that batch, and its errors were fixed before the next batch. 252 answers were scored. Fourteen answers on two sites are left out, because IRIS read the wrong page as the privacy policy there; that fault is counted separately. OMARO confirmed the nine answers where the policy text left room for more than one reading before this score was published.</p>
-<p><strong>IRIS has not yet passed its release gate.</strong> Every run found wording the rules had not met before; every error was fixed and added as a test, and the next run uses fresh sites. These numbers will be updated after every run.</p>
+<p>Run 3 was read in three batches of fresh sites. Each batch was scored cold, with the reader as it stood before that batch, and its wrong "At risk" and "Respected" answers were fixed before the next batch. 252 answers were scored. Fourteen answers on two sites are left out, because IRIS read the wrong page as the privacy policy there; that fault is counted separately. OMARO confirmed the nine answers where the policy text left room for more than one reading before this score was published.</p>
+<p><strong>IRIS has not yet passed its release gate.</strong> Every run found wording the rules had not met before. Every answer wrongly "At risk" or wrongly "Respected" was fixed and added as a test, and the next run uses fresh sites. Some smaller misses remain: on 2026-12-22 the reader got 228 of run 3's 252 answers right, and 163 of run 5's 175. These numbers will be updated after every run.</p>
 <h3>What comes next</h3>
 <p>Written rules miss wording they have not seen. OMARO is preparing a small reading model, trained on sentences OMARO has confirmed, from an open base model with a public license. It will run on your device, beside the rules, and replace them only when it scores better on fresh sites. Its base model, training sources and scores will be published.</p>
 <h3>6. Limits</h3>
@@ -341,4 +347,5 @@
 <li>IRIS gives no legal advice and makes no finding that a company follows or breaks any law.</li>
 </ul>
 <h3>7. Corrections</h3>
-<p>If IRIS misreads a site, use <strong>Copy findings</strong> or <strong>Save for review</strong> and send it to governance@omaro.org. Every confirmed misread becomes a test that every later version must pass.</p></div></section>
+<p>If IRIS misreads a site, use <strong>Copy findings</strong> or <strong>Save for review</strong> and send it to governance@omaro.org. Every confirmed misread becomes a test that every later version must pass.</p>
+<p><strong>If your company disputes a reading,</strong> write to governance@omaro.org and say which answer is wrong and which sentence of your policy shows it. OMARO answers within 30 days. A misread is corrected in the next version of IRIS.</p></div></section>
