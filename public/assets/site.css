@@ -213,7 +213,7 @@ p { margin: 0 0 18px; }
 .chat-sugg button:hover { color: var(--text); border-color: var(--silver); }
 .chat-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--line); }
 .chat-form textarea { flex: 1; resize: none; height: 46px; max-height: 120px; background: var(--bg); color: var(--text); border: 1px solid var(--line-2); border-radius: 10px; padding: 11px 12px; font: inherit; font-size: 16px; }
-.chat-form button { background: var(--text); color: var(--bg); border: 0; border-radius: 10px; padding: 0 16px; font: inherit; font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.chat-form button { background: var(--iris); color: #fff; border: 0; border-radius: 10px; padding: 0 16px; font: inherit; font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
 .chat-form button:disabled { opacity: .5; cursor: default; }
 .chat-note { padding: 0 16px 12px; font-size: 13px; color: var(--stone); }
 .chat-note a { color: var(--muted); }
