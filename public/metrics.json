@@ -1,15 +1,15 @@
 {
  "format": "omaro-metrics/1",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "note": "Counted from IRIS's own builds and published tests. This site counts no visitors.",
  "figures": {
-  "tests": 1056,
+  "tests": 1180,
   "accuracy": "79.0%",
   "accuracy_run": "Held-out run 3, published 2026-11-21",
   "gold_sites": 98,
-  "latest_linux": "0.1.80",
-  "latest_firefox": "0.9.83",
-  "latest_build": "0.1.80 \u00b7 0.9.83",
+  "latest_linux": "0.1.84",
+  "latest_firefox": "0.9.90",
+  "latest_build": "0.1.84 \u00b7 0.9.90",
   "accounts": null,
   "downloads": null
  }
