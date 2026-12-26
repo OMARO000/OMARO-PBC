@@ -95,7 +95,7 @@ const KB: Chunk[] = [
 "page": "HAI Standard",
 "title": "HAI Standard: AI that answers to people.",
 "url": "/hai-standard",
-"text": "The HAI Standard sets out what any organization that builds or deploys AI owes the people it affects. It has nine pillars, and an organization answers to all nine. IRIS uses it to read the AI in the products you use. AI already outpaces people at speed, scale and pattern recognition. Moral judgment in context, real relationships and accountability still need a person who can answer for the result. A system with people overseeing it fails gently and can be corrected. The HAI Standard writes that oversight into how AI is built. The nine pillars"
+"text": "The HAI Standard sets out what any organization that builds or deploys AI owes the people it affects. It has nine pillars, and an organization answers to all nine. IRIS uses it to read the AI in the products you use. AI already outpaces people at speed, scale and pattern recognition. Moral judgment in context, real relationships and accountability still need a person who can answer for the result. When people oversee a system, its mistakes can be caught and corrected. The HAI Standard writes that oversight into how AI is built. The nine pillars"
 },
 {
 "page": "HAI Standard",
@@ -111,9 +111,9 @@ const KB: Chunk[] = [
 },
 {
 "page": "HAI Standard",
-"title": "HAI Standard: The standard, applied where you are.",
+"title": "HAI Standard: Code scored against the nine pillars.",
 "url": "/hai-standard",
-"text": "When IRIS reads a public code repository, it scores what the software does with people's data against the nine pillars, with any machine learning and its model card. OMARO holds its own products to the same standard and publishes the results on the Transparency page. The full white paper and its executive edition are being revised. Both will be on Origins when they're ready. See IRIS"
+"text": "When IRIS reads a public code repository, it scores what the software does with people's data against the nine pillars. If the software uses machine learning, IRIS reads the model card too. OMARO holds its own products to the same standard and will publish the results on the Transparency page. The full white paper and its executive edition are being revised. Both will be on Origins when they're ready. See IRIS"
 },
 {
 "page": "Transparency",
