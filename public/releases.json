@@ -1,19 +1,19 @@
 {
  "format": "omaro-releases/1",
- "written": "2026-12-27T16:23Z",
+ "written": "2026-12-28T20:11Z",
  "channels": [
   {
    "id": "firefox",
    "name": "IRIS Lite for Firefox",
-   "version": "0.9.92",
-   "date": "2026-12-27",
+   "version": "0.9.94",
+   "date": "2026-12-28",
    "public": false
   },
   {
    "id": "linux",
    "name": "IRIS Co-OS for Linux",
-   "version": "0.1.86",
-   "date": "2026-12-27",
+   "version": "0.1.88",
+   "date": "2026-12-28",
    "public": false
   },
   {
